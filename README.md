@@ -74,7 +74,7 @@ class VenuMadhav:
 - 🌱 Experimenting with new tools and technologies
 - 📚 Improving problem-solving
 
-
+---
 ## 📌 Featured Projects
 
 | Project | What it does | Tech | Result |
