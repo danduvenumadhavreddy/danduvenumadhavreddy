@@ -13,7 +13,7 @@ class VenuMadhav:
     role       = "B.Tech CSE (AI) Student"
     focus      = ["Data Science", "Machine Learning", "Deep Learning"]
     learning   = ["Neural Networks", "Transformers", "NLP", "LLMs", "RAG"]
-    philosophy = "Learn by doing. Ship, break, fix, repeat."
+    philosophy = "Learn by doing."
 
     def current_mission(self):
         return "Building ML & DL projects that actually work 🚀"
@@ -71,28 +71,19 @@ class VenuMadhav:
 - 🧠 Building **Machine Learning & Deep Learning** projects
 - 🔬 Exploring **Neural Networks, NLP and AI**
 - 🌱 Experimenting with new tools and technologies
-- 📚 Learning something new every single day
+- 📚 Improving problem-solving
 
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
 
 ## 📌 Featured Projects
 
-| Project | Description | Tech |
-|---|---|---|
-| 🔹 **Project One** | Short one-line description | `Python` `Scikit-learn` |
-| 🔹 **Project Two** | Short one-line description | `PyTorch` `NumPy` |
-| 🔹 **Project Three** | Short one-line description | `Pandas` `Matplotlib` |
+| Project | What it does | Tech | Result |
+|---|---|---|---|
+| 🎬 [**IMDB Sentiment Analysis (RNN)**](https://github.com/danduvenumadhavreddy/imdb-sentiment-analysis-rnn) | Binary sentiment classification of 50K movie reviews | `PyTorch` `RNN` `NLTK` `TF-IDF` | **~85.2%** test accuracy |
+| 🖼️ [**CIFAR-10 CNN**](https://github.com/danduvenumadhavreddy/CIFAR10-CNN-pytorch) | 3-block CNN that classifies CIFAR-10 images | `PyTorch` `CNN` | **74.71%** in 10 epochs |
+| ⚡ [**Power Plant Energy Prediction**](https://github.com/danduvenumadhavreddy/powerplant-energy-prediction-ANN_Regression) | ANN regression predicting hourly net electrical output from ambient conditions | `PyTorch` `ANN` `Regression` | **R² ≈ 0.934** |
+| 🛒 [**SmartCart Customer Segmentation**](https://github.com/danduvenumadhavreddy/smartcart-customer-segmentation) | Unsupervised segmentation of e-commerce customers by demographics, spending and engagement | `Python` `Unsupervised ML` | Customer segments for personalization |
+| 🏦 [**LoanWise Loan Approval Prediction**](https://github.com/danduvenumadhavreddy/LoanWise-Intelligent-Loan-Approval-Prediction-System) | Predicts loan approval from applicant financial and demographic data | `Python` `Pandas` `NumPy` `Scikit-learn` | Multi-model comparison |
+| 🩺 [**NovaGen Health Status Prediction**](https://github.com/danduvenumadhavreddy/NovaGen-Labs-Health-Status-Prediction) | Classifies health status from lifestyle and health indicators | `Logistic Regression` `Decision Tree` `Random Forest` | Multi-model comparison |
 
 ---
 
@@ -100,13 +91,12 @@ class VenuMadhav:
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/venu-madhav-reddy-dandu)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:danduvenumadhavreddy@gmail.com)
 
 <br>
 
-*"Learning, building, and getting better every day."* 🚀
+*"Learning, building, and getting better."* 🚀
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
 
